@@ -26,7 +26,7 @@ A clean, minimalist web application that fetches and displays raw [PageSpeed Ins
 1. Clone or download this repository:
 
    ```bash
-   cd imedia-insights-extractor
+   cd page-insights-extractor
    ```
 
 2. Install dependencies:
